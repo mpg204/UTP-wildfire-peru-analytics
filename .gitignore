@@ -1,0 +1,6 @@
+data/raw/*.csv
+
+data/processed/combined_clean.csv
+
+__pycache__/
+*.pyc
